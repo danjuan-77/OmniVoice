@@ -24,7 +24,7 @@
 
 - [x] 4.1 `omnivoice-infer --model k2-fsa/OmniVoice --text "..." --output /tmp/omnivoice_smoke.wav`(auto voice)rc=0,本地缓存加载 + 2s 生成
 - [x] 4.2 输出校验:`/tmp/omnivoice_smoke.wav` 有效,**24000Hz / 3.40s / 单声道** ✅
-- [ ] 4.3 (可选,未做)启动 demo:`uv run omnivoice-demo --ip 0.0.0.0 --port 8080 --no-asr`,确认服务起在对外端口 8080
+- [x] 4.3 启动 demo:`omnivoice-demo --ip 0.0.0.0 --port 8080 --no-asr` 实测在 `http://0.0.0.0:8080` 起服务(HTTP 200);验证后已关闭释放显存
 
 ## 5. 模型迁移到统一目录 `/apdcephfs_gy6/share_303407316/kevintutu/models`
 
